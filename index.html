@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>LVB B2B | Automatización de Prospección Comercial con IA</title>
+    <meta name="description" content="LVB B2B Automation ayuda a empresas de servicios de software, agencias y consultoras en Brasil y LatAm a automatizar su prospección outbound, calificar leads con IA y escalar ventas sin grandes equipos de SDRs.">
+    <meta name="keywords" content="prospección B2B, automatización de ventas, n8n, leads calificados, scraping B2B, IA conversacional, Chatwoot, OpenAI, SDR Brasil, generación de demanda">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://losju.github.io/lvb-b2b/">
+    <meta property="og:title" content="LVB B2B | Automatización de Prospección Comercial con IA">
+    <meta property="og:description" content="Mapea, califica y contacta prospectos B2B automáticamente mediante workflows de n8n e Inteligencia Artificial. Reduce costos de SDRs internos.">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Glow Background Blobs -->
+    <div class="ambient-glow glow-top-right"></div>
+    <div class="ambient-glow glow-bottom-left"></div>
+    <div class="ambient-glow glow-middle"></div>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container">
+            <div class="nav-container">
+                <a href="#" class="logo" id="logo-home">
+                    <!-- Premium Gear/Flow SVG Logo -->
+                    <svg viewBox="0 0 32 32">
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#6366f1" />
+                                <stop offset="100%" stop-color="#a855f7" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M16 4C9.37 4 4 9.37 4 16s5.37 12 12 12s12-5.37 12-12S22.63 4 16 4zm0 22c-5.52 0-10-4.48-10-10S10.48 6 16 6s10 4.48 10 10s-4.48 10-10 10z" fill="url(#logoGrad)" />
+                        <path d="M16 10c-3.31 0-6 2.69-6 6s2.69 6 6 6s6-2.69 6-6s-2.69-6-6-6zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4s4 1.79 4 4s-1.79 4-4 4z" fill="url(#logoGrad)" />
+                        <circle cx="16" cy="16" r="2" fill="#06b6d4" />
+                        <circle cx="16" cy="7" r="1.5" fill="#f8fafc" />
+                        <circle cx="25" cy="16" r="1.5" fill="#f8fafc" />
+                        <circle cx="16" cy="25" r="1.5" fill="#f8fafc" />
+                        <circle cx="7" cy="16" r="1.5" fill="#f8fafc" />
+                    </svg>
+                    <span class="logo-text">LVB B2B</span>
+                </a>
+                
+                <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <nav>
+                    <ul class="nav-menu" id="nav-menu">
+                        <li><a href="#services" class="nav-link">Servicios</a></li>
+                        <li><a href="#calculator" class="nav-link">Calculadora ROI</a></li>
+                        <li><a href="#process" class="nav-link">Metodología</a></li>
+                        <li><a href="#faq" class="nav-link">FAQ</a></li>
+                        <li><a href="#contact" class="nav-link">Contacto</a></li>
+                        <li><a href="#contact" class="btn btn-primary" id="nav-cta">Auditoría Gratis</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="section hero" id="home">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-content">
+                    <div class="badge">
+                        <span class="badge-pulse"></span>
+                        Prospección B2B Automatizada para Software & Tech
+                    </div>
+                    <h1 class="hero-title">
+                        Multiplica tus Leads B2B. <br>
+                        <span class="text-gradient">Automatiza tu Prospección.</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Mapeamos, calificamos y contactamos a tus clientes ideales en piloto automático usando IA y workflows avanzados de n8n. Reduce la dependencia de SDRs internos y escala tus ingresos.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Solicitar Auditoría Gratis</a>
+                        <a href="#calculator" class="btn btn-secondary">Calcular Ahorro</a>
+                    </div>
+                    
+                    <div class="hero-social-proof">
+                        <p class="proof-title">Tecnologías integradas en nuestro ecosistema</p>
+                        <div class="proof-logos">
+                            <div class="proof-logo" title="n8n Workflows">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 14h-2v-2h2v2zm0-4h-2V7h2v5z" /></svg>
+                                <span>n8n.io</span>
+                            </div>
+                            <div class="proof-logo" title="OpenAI GPTs">
+                                <svg viewBox="0 0 24 24"><path d="M19 12h-2v-2h2v2zm-4-4h-2v2h2V8zm-4-4H9v2h2V4zm-2 6H5v2h2v-2zm14 8h-4v-2h4v2zm-6-2h-2v2h2v-2zm-6 2H3v-2h2v2z" /></svg>
+                                <span>OpenAI</span>
+                            </div>
+                            <div class="proof-logo" title="Chatwoot Prospección">
+                                <svg viewBox="0 0 24 24"><path d="M18 10.3c0-.1 0-.1 0 0-.5-2.2-2.5-3.8-4.8-3.8-.9 0-1.7.3-2.4.8C10 5.4 8.1 4 5.9 4 3 4 .7 6.1.1 9c-.1.3-.1.6-.1 1 0 .2 0 .4.1.5C0 10.7 0 10.8 0 11c0 2.8 2.2 5 5 5h13c3.3 0 6-2.7 6-6s-2.7-5.7-6-5.7z" /></svg>
+                                <span>Chatwoot</span>
+                            </div>
+                            <div class="proof-logo" title="Data Scraping">
+                                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.4z" /></svg>
+                                <span>Scraping</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Interactive Pure CSS Dashboard Visual -->
+                <div class="hero-visual">
+                    <div class="floating-card card-1">
+                        <p class="fc-title">Leads Calificados</p>
+                        <p class="fc-val">84 leads</p>
+                        <p class="fc-trend">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                            +24% este mes
+                        </p>
+                    </div>
+                    
+                    <div class="dashboard-mockup">
+                        <div class="dashboard-header">
+                            <div class="dashboard-dots">
+                                <div class="dot dot-red"></div>
+                                <div class="dot dot-yellow"></div>
+                                <div class="dot dot-green"></div>
+                            </div>
+                            <div class="dashboard-title">PROCESOS ACTIVOS DE LVB B2B</div>
+                            <div>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                            </div>
+                        </div>
+                        <div class="dashboard-body">
+                            <div class="db-row">
+                                <div class="db-info">
+                                    <div class="db-icon-container">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle></svg>
+                                    </div>
+                                    <div class="db-label">
+                                        <span class="db-name">Mapeo & Scraping de Leads</span>
+                                        <span class="db-sub">Google Maps & Registros Públicos</span>
+                                    </div>
+                                </div>
+                                <span class="db-status success pulse-anim">Activo</span>
+                            </div>
+                            
+                            <div class="db-row">
+                                <div class="db-info">
+                                    <div class="db-icon-container green">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"></rect><line x1="12" y1="10" x2="12" y2="18"></line></svg>
+                                    </div>
+                                    <div class="db-label">
+                                        <span class="db-name">Calificación con IA</span>
+                                        <span class="db-sub">Filtro automático de ICP / Buyer Persona</span>
+                                    </div>
+                                </div>
+                                <span class="db-status success pulse-anim">Activo</span>
+                            </div>
+
+                            <div class="db-row">
+                                <div class="db-info">
+                                    <div class="db-icon-container cyan">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path><path d="M22 12A10 10 0 0 0 12 2v10z"></path></svg>
+                                    </div>
+                                    <div class="db-label">
+                                        <span class="db-name">Prospección Conversacional</span>
+                                        <span class="db-sub">n8n → Chatwoot → OpenAI</span>
+                                    </div>
+                                </div>
+                                <span class="db-status pulse-anim">Ejecutando</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-card card-2">
+                        <p class="fc-title">Esfuerzo SDR</p>
+                        <p class="fc-val">-75% tiempo</p>
+                        <p class="fc-trend">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+                            Foco en llamadas de venta
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Features Matrix -->
+    <section class="section services reveal" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Soluciones de Automatización Comercial</h2>
+                <p>Automatizamos las tareas operativas repetitivas que desgastan a tu equipo comercial, entregando oportunidades de venta calificadas y validadas.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Card 1: Mapeo Automatizado -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">1. Mapeo Automático</h3>
+                    <p class="service-desc">Extraemos bases de datos de prospectos en frío a través de fuentes públicas corporativas y de Google, alineadas exactamente a tu Perfil de Cliente Ideal (ICP).</p>
+                    <ul class="service-features">
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Scraping sobre fuentes públicas
+                        </li>
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Segmentación por geolocalización e industria
+                        </li>
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Mapeo dinámico y estructurado
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Calificación Inteligente -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">2. Calificación con IA</h3>
+                    <p class="service-desc">Nuestros algoritmos analizan el sitio web de cada lead para validar si cumple con las métricas comerciales e indicativos clave antes de iniciar contacto.</p>
+                    <ul class="service-features">
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Filtrado inteligente de Buyer Persona
+                        </li>
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Validación automática de tecnología
+                        </li>
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Scoring de lead personalizado
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Prospección Conversacional -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">3. Prospección con IA</h3>
+                    <p class="service-desc">Automatizamos el contacto inicial en frío mediante asistentes basados en IA conversacional integrados con Chatwoot y APIs de OpenAI/Claude.</p>
+                    <ul class="service-features">
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Mensajes personalizados a escala
+                        </li>
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Detección inteligente de respuestas
+                        </li>
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Iteración constante de copys y prompts
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 4: Transferencia Comercial -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                            <polyline points="16 7 22 7 22 13"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">4. Transferencia Comercial</h3>
+                    <p class="service-desc">El bot entrega el lead calificado y con interés explícito validado al equipo comercial humano. Tus SDRs solo intervienen para el cierre final.</p>
+                    <ul class="service-features">
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Alertas instantáneas de prospectos
+                        </li>
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Integración directa con tu CRM
+                        </li>
+                        <li class="service-feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Optimización de la tasa de conversión
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive ROI Calculator Widget -->
+    <section class="section calculator-section reveal" id="calculator">
+        <div class="container">
+            <div class="section-header">
+                <h2>Calcula el Retorno de Inversión (ROI)</h2>
+                <p>Evalúa las horas perdidas y el presupuesto liberado que puedes recuperar al delegar la búsqueda y calificación inicial en la automatización de LVB B2B.</p>
+            </div>
+            
+            <div class="calc-wrapper">
+                <div class="calc-inputs">
+                    <!-- Slider 1: SDR count -->
+                    <div class="calc-group">
+                        <div class="calc-label-row">
+                            <label for="input-employees" class="calc-label">Tamaño del Equipo (SDRs / BDRs)</label>
+                            <span class="calc-val-bubble" id="val-employees">4</span>
+                        </div>
+                        <input type="range" class="range-slider" id="input-employees" min="1" max="30" value="4">
+                    </div>
+
+                    <!-- Slider 2: Hours spent per SDR weekly -->
+                    <div class="calc-group">
+                        <div class="calc-label-row">
+                            <label for="input-hours" class="calc-label">Horas Semanales de Prospección Manual por SDR</label>
+                            <span class="calc-val-bubble" id="val-hours">15 hrs</span>
+                        </div>
+                        <input type="range" class="range-slider" id="input-hours" min="2" max="40" value="15">
+                    </div>
+
+                    <!-- Slider 3: Hourly SDR cost -->
+                    <div class="calc-group">
+                        <div class="calc-label-row">
+                            <label for="input-wage" class="calc-label">Costo Promedio por Hora Comercial (USD)</label>
+                            <span class="calc-val-bubble" id="val-wage">$25/hr</span>
+                        </div>
+                        <input type="range" class="range-slider" id="input-wage" min="10" max="80" value="25">
+                    </div>
+                </div>
+                
+                <div class="calc-results">
+                    <div class="results-bg-glow"></div>
+                    
+                    <div class="result-card">
+                        <p class="result-title">Pérdida Mensual en Tareas Repetitivas</p>
+                        <p class="result-value" id="res-monthly">$6,500</p>
+                        <p class="result-desc" id="res-monthly-hours">Equivalente a 260 horas operativas perdidas al mes.</p>
+                    </div>
+
+                    <div class="result-card">
+                        <p class="result-title">Ahorro Anual Estimado con Automatización</p>
+                        <p class="result-value" id="res-annual">$78,000</p>
+                        <p class="result-desc">Dinero redirigido directamente a optimizar el cierre comercial humano.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Workflow Section -->
+    <section class="section process reveal" id="process">
+        <div class="container">
+            <div class="section-header">
+                <h2>Metodología de Implementación</h2>
+                <p>Desplegamos un sistema estable y gestionado externamente adaptado a las métricas e ICP de tu negocio.</p>
+            </div>
+            
+            <div class="process-flow">
+                <!-- Step 1 -->
+                <div class="process-step active">
+                    <div class="step-num">01</div>
+                    <h3 class="step-title">Definición de ICP</h3>
+                    <p class="step-desc">Identificamos en detalle el Perfil de Cliente Ideal (ICP) y buyer persona de tu servicio tecnológico.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="process-step">
+                    <div class="step-num">02</div>
+                    <h3 class="step-title">Mapeo & Workflows</h3>
+                    <p class="step-desc">Configuramos el scraping automatizado en n8n sobre fuentes públicas de información corporativa.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="process-step">
+                    <div class="step-num">03</div>
+                    <h3 class="step-title">Calificación con IA</h3>
+                    <p class="step-desc">Estructuramos los criterios de calificación de IA y los flujos conversacionales automatizados.</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="process-step">
+                    <div class="step-num">04</div>
+                    <h3 class="step-title">Hand-off Comercial</h3>
+                    <p class="step-desc">Transferimos los leads interesados y calificados para que tu equipo comercial ejecute el cierre.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section faq reveal" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Preguntas Frecuentes</h2>
+                <p>Resolvemos tus dudas sobre el funcionamiento, integración y seguridad del sistema de prospección automatizada.</p>
+            </div>
+            
+            <div class="faq-list">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Para qué tipo de empresas está diseñado LVB B2B?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Está diseñado para empresas de servicios de software, agencias de desarrollo, consultoras tecnológicas y empresas SaaS B2B con ticket medio o alto en Brasil y LatAm, que tienen dificultades estructurales para generar leads de manera constante y previsible.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Reemplaza a mis SDRs comerciales internos?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. El sistema automatiza las etapas más tediosas y operativas del funnel (mapeo manual, scraping de datos, calificación y primer contacto en frío). Tus SDRs se liberan de estas tareas de baja productividad para enfocarse exclusivamente en reunirse y cerrar llamadas con leads comerciales calificados e interesados.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Qué plataformas tecnológicas integran la solución?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nuestra arquitectura combina n8n como motor principal de workflows y automatizaciones, APIs de IA Generativa (OpenAI/Claude) para el análisis contextual e interacciones personalizadas, scraping de fuentes públicas (Google Maps, portales corporativos) y Chatwoot como consola conversacional.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>¿Cómo garantizan el cumplimiento normativo y ético de datos?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Utilizamos exclusivamente datos comerciales públicos accesibles en internet (como perfiles empresariales de Google y datos abiertos corporativos), alindados con la LGPD brasileña. Además, implementamos procesos de supervisión humana constante y facilitamos la opción de exclusión inmediata de contacto para los leads (opt-out).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Capture Form Section -->
+    <section class="section contact reveal" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div>
+                        <h2>Acelera tus ventas. <br><span class="text-gradient">Agenda tu auditoría gratis.</span></h2>
+                        <p class="footer-desc" style="max-width:100%; margin-top: 12px;">
+                            Analizaremos tu mercado, definiremos tu ICP ideal y te entregaremos una propuesta metodológica de prospección automatizada sin costo.
+                        </p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="cd-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div class="cd-text">
+                                <p>Correo Electrónico</p>
+                                <p>hola@lvbb2b.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="cd-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div class="cd-text">
+                                <p>Área de Operación</p>
+                                <p>Empresas de Software - Brasil & LatAm</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://twitter.com" class="social-icon" target="_blank" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                        </a>
+                        <a href="https://linkedin.com" class="social-icon" target="_blank" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="https://github.com" class="social-icon" target="_blank" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <form class="lead-form" id="lead-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact-name">Tu Nombre</label>
+                            <input type="text" id="contact-name" class="form-input" placeholder="Alejandro Silva" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-company">Nombre de la Empresa</label>
+                            <input type="text" id="contact-company" class="form-input" placeholder="Tech Solutions Ltda" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact-email">Correo Corporativo</label>
+                            <input type="email" id="contact-email" class="form-input" placeholder="alejandro@techsolutions.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-phone">Teléfono / WhatsApp</label>
+                            <input type="tel" id="contact-phone" class="form-input" placeholder="+54 9 11 5567-8910">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-message">Procesos Actuales / Retos Comerciales</label>
+                        <textarea id="contact-message" class="form-input" placeholder="Cuéntanos brevemente si ya realizas prospección en frío, qué problemas tienes con tu pipeline comercial y qué tecnologías utilizas actualmente." required></textarea>
+                    </div>
+
+                    <label class="form-checkbox">
+                        <input type="checkbox" required>
+                        <span>Consiento que LVB B2B almacene mis datos para contactarme sobre servicios de automatización de acuerdo con su Política de Privacidad.</span>
+                    </label>
+
+                    <button type="submit" class="btn btn-primary" style="margin-top: 12px; width: 100%;">
+                        Reservar Auditoría Gratis
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Feedback Overlay -->
+    <div class="success-modal" id="success-modal">
+        <div class="success-content">
+            <div class="success-icon-wrapper">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+            </div>
+            <h3>¡Auditoría Solicitada con Éxito!</h3>
+            <p>Muchas gracias por contactarte con LVB B2B. Un consultor especializado en operaciones comerciales analizará tu mercado e ICP y te enviará un correo electrónico en menos de un día hábil para coordinar la llamada diagnóstica.</p>
+            <button class="btn btn-primary" id="success-close" style="width: 100%;">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo">
+                        <svg viewBox="0 0 32 32" style="width:26px; height:26px;">
+                            <path d="M16 4C9.37 4 4 9.37 4 16s5.37 12 12 12s12-5.37 12-12S22.63 4 16 4zm0 22c-5.52 0-10-4.48-10-10S10.48 6 16 6s10 4.48 10 10s-4.48 10-10 10z" fill="url(#logoGrad)" />
+                        </svg>
+                        <span class="logo-text" style="font-size: 1.25rem;">LVB B2B</span>
+                    </a>
+                    <p class="footer-desc">
+                        Diseñamos, implementamos y gestionamos workflows estables de prospección comercial outbound asistidos por Inteligencia Artificial y n8n.
+                    </p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Soluciones</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services" class="footer-link">Scraping de Leads</a></li>
+                        <li><a href="#services" class="footer-link">Calificación IA</a></li>
+                        <li><a href="#services" class="footer-link">Prospección en Frío</a></li>
+                        <li><a href="#services" class="footer-link">Traspaso Comercial</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Empresa</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Sobre Nosotros</a></li>
+                        <li><a href="#" class="footer-link">Casos de Éxito</a></li>
+                        <li><a href="#" class="footer-link">Blog Comercial</a></li>
+                        <li><a href="#" class="footer-link">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Legalidad</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Política de Privacidad</a></li>
+                        <li><a href="#" class="footer-link">Términos del Servicio</a></li>
+                        <li><a href="#" class="footer-link">Adecuación LGPD</a></li>
+                        <li><a href="#" class="footer-link">Seguridad de Datos</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 LVB B2B Automation Inc. Todos los derechos reservados. Optimizado para empresas de software.</p>
+                <p>Diseñado para GitHub Pages</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScripts -->
+    <script src="app.js"></script>
+</body>
+</html>
